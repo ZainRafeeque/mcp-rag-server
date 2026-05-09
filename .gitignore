@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.env
+.fastembed_cache/
+.index_cache/
+.DS_Store
+.idea/
+.vscode/
